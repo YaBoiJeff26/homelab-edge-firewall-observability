@@ -103,9 +103,3 @@ flowchart TD
 * **Zero-CapEx Enterprise Architecture:** Delivered enterprise firewalling, local DNS/DHCP management, and real-time DPI on existing repurposed desktop hardware (`Intel i5-10400`) with only **16.43% internal RAM utilization** and **0% swap overhead**, avoiding ~$200–$400 in dedicated hardware appliance costs.
 
 ---
-
-## 9. ATS CV Bullets (STAR/XYZ Format)
-* **Re-engineered a multi-floor home lab network by deploying a virtualized OPNsense 26.7.10 edge firewall on Proxmox VE and reconfiguring cascaded routers into Layer-2 bridge/repeater topologies**, eliminating Double NAT bottlenecks and centralizing gateway routing across 15+ active endpoints with zero hardware CapEx.
-* **Implemented centralized Layer-7 Deep Packet Inspection (DPI) by integrating `ntopng` v7.0 and localhost-hardened `Redis` on OPNsense**, achieving 100% real-time per-device application and bandwidth visibility while maintaining a lean 16.43% firewall RAM footprint.
-* **Designed a deterministic IP Address Management (IPAM) scheme using Dnsmasq DHCP static reservations and local DNS overrides**, segmenting core infrastructure and user devices into structured `/24` blocks (`.1–.40`) and eliminating mobile MAC-randomization IP drift.
-* **Hardened virtualized firewall operations by integrating QEMU Guest Agent telemetry and establishing a phased SecOps roadmap**, preparing the edge gateway for transparent DNS sinkhole redirection, Suricata IDS/IPS rule tuning, and Wazuh SIEM syslog ingestion.
